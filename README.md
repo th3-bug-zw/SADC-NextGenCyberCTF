@@ -46,6 +46,7 @@ nc 109.205.181.210 19906
 
 Upon connection, the system displayed a menu for crafting an ROP chain:
 ```plaintext
+
 /bin/sh stored on 0x404070
 
 [Menu Options]
